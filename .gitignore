@@ -1,0 +1,26 @@
+# Bo qua toan bo tep nhat ky
+*.log
+
+# Ngoai le: Van theo doi tep nhat ky quan trong nay
+!important.log
+
+# Bo qua toan bo thu muc chua thu vien va san pham bien dich
+node_modules/
+build/
+dist/
+
+# Bo qua cac tep tam o moi thu muc con
+**/*.tmp
+
+# Chi bo qua tep TODO nam o goc thu muc, khong bo qua subdir/TODO
+/TODO
+
+# Tep bien moi truong chua thong tin nhay cam
+.env
+.env.local
+*.key
+
+# Tep rac do he dieu hanh tu dong tao
+.DS_Store
+Thumbs.db
+secrets.txt
